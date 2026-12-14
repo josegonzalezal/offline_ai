@@ -1,16 +1,17 @@
 # Heavy model weights and multimodal projectors
-models/*.gguf
-models/*.bin
-models/*.safetensors
+models/*
 !models/.gitkeep
 
 # Compiled binaries and GPU runtime libraries (Vulkan / CUDA)
-bin/
+bin/*
+!bin/.gitkeep
 *.exe
 *.dll
 *.so
 *.dylib
-!bin/.gitkeep
+
+# Optional portable Python
+python/
 
 # Python cache, virtual environments, and build artifacts
 __pycache__/
@@ -29,8 +30,6 @@ dist/
 *.temp
 *.bak
 *.swp
-list[dict]
-str
 
 # Windows and editor metadata
 Thumbs.db

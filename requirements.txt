@@ -1,0 +1,5 @@
+# No external pip packages are required: every script uses only the Python standard library
+# (urllib, json, re, html, argparse, subprocess, ...). Python 3.10 or newer is needed.
+#
+# A portable Python is optional: copy the Windows "embeddable" Python into a folder named
+# python\ next to run.bat and smart_run.bat will use it automatically.
