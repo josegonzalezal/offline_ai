@@ -1,0 +1,4 @@
+# No external pip packages required for basic stdlib mode (urllib, html, json, re, datetime)
+# Optional packages if you extend web_chat.py later:
+# httpx
+# beautifulsoup4
